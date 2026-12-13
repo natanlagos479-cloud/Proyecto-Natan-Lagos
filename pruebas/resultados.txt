@@ -1,0 +1,4 @@
+Barrio abandonado: ruta de tiles libre, dimensiones correctas
+Hospital: ruta de tiles libre, dimensiones correctas
+Base militar: ruta de tiles libre, dimensiones correctas
+Helipuerto: ruta de tiles libre, dimensiones correctas
